@@ -19,4 +19,4 @@ How to work:
 12. Check what this connection can do and how much is left with the capabilities tool. It reports page sizes, the cursor lifetime, the request rate and the daily reading allowance.
 13. On the Claude address (`/mcp/claude`) there is no image tool: use the hand-off tool to give the user a link that opens the ad in StealAds. If the user needs help or reports a problem, offer the support tool.
 
-Full skills: [`skills/`](skills). Help: hello@stealads.ai.
+Full skills: [`skills/`](../skills/). Help: hello@stealads.ai.
