@@ -2,7 +2,7 @@
 
 **Ask your AI what ads your competitors keep paying to run. Then make your version.**
 
-[![MIT license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Works with Claude](https://img.shields.io/badge/works%20with-Claude-D97757.svg)](#install-in-one-line) [![Works with ChatGPT](https://img.shields.io/badge/works%20with-ChatGPT-10A37F.svg)](#install-in-one-line) [![Works with Cursor](https://img.shields.io/badge/works%20with-Cursor-111.svg)](#install-in-one-line) [![Works with Codex](https://img.shields.io/badge/works%20with-Codex-555.svg)](#install-in-one-line) [![MCP](https://img.shields.io/badge/MCP-remote%20server-blue.svg)](https://stealads.ai)
+[![MIT license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Works with Claude](https://img.shields.io/badge/works%20with-Claude-D97757.svg)](#install-in-one-line) [![Works with ChatGPT](https://img.shields.io/badge/works%20with-ChatGPT-10A37F.svg)](#install-in-one-line) [![Works with Cursor](https://img.shields.io/badge/works%20with-Cursor-111.svg)](#install-in-one-line) [![Works with Codex](https://img.shields.io/badge/works%20with-Codex-555.svg)](#install-in-one-line) [![MCP](https://img.shields.io/badge/MCP-remote%20server-blue.svg)](https://stealads.ai) [![StealAds MCP connector](https://glama.ai/mcp/connectors/ai.stealads/stealads/badges/score.svg)](https://glama.ai/mcp/connectors/ai.stealads/stealads)
 
 Your AI is good at writing ads. It is bad at knowing which ads work. It has never seen what your rivals are running this week, which ads they cut after nine days, or which ones they have kept alive for six months.
 
@@ -38,8 +38,8 @@ You sign in with your StealAds account the first time. No keys to paste. You app
 | --- | --- |
 | **Claude Code** (server + skills) | `/plugin install stealads --marketplace TheMattBerman/ads-mcp` |
 | **Claude Code** (server only) | `claude mcp add --transport http stealads https://mcp.stealads.ai/mcp`, then `/mcp` to sign in |
-| **Claude** (claude.ai, Desktop) | Connectors directory, one click, once StealAds is listed (research in Claude; making the ad opens the StealAds app). Until then, or to make ads in the chat: Customize > Connectors > add custom connector > `https://mcp.stealads.ai/mcp` |
-| **ChatGPT** | ChatGPT's app directory once StealAds is listed. Until then, Developer Mode > create an app > `https://mcp.stealads.ai/mcp` > OAuth |
+| **Claude** (claude.ai, Desktop) | Customize > Connectors > add custom connector > `https://mcp.stealads.ai/mcp`, then sign in to StealAds |
+| **ChatGPT** | [Add the StealAds plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af4d9f919e881919481e27ee24f1c9c), select Connect and sign in to StealAds |
 | **Cursor** | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=stealads&config=eyJ1cmwiOiJodHRwczovL21jcC5zdGVhbGFkcy5haS9tY3AifQ==), or add `{"mcpServers":{"stealads":{"url":"https://mcp.stealads.ai/mcp"}}}` to `.cursor/mcp.json` |
 | **Codex** | `codex mcp add stealads --url https://mcp.stealads.ai/mcp` then `codex mcp login stealads` |
 | **Gemini CLI** | `gemini mcp add --transport http stealads https://mcp.stealads.ai/mcp`, then `/mcp auth stealads` |
