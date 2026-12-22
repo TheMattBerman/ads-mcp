@@ -172,7 +172,7 @@ Ask your AI to contact StealAds support from inside the chat, email [hello@steal
 
 ## Also in this repo
 
-[`AGENTS.md`](AGENTS.md) for agents that read it · [`docs/prompts.md`](docs/prompts.md) more prompts · [`docs/tools.md`](docs/tools.md) what each tool does · [`docs/chatgpt-instructions.md`](docs/chatgpt-instructions.md) for ChatGPT Projects
+[Agent instructions](rules/AGENTS.md) · [`docs/prompts.md`](docs/prompts.md) more prompts · [`docs/tools.md`](docs/tools.md) what each tool does · [`docs/chatgpt-instructions.md`](docs/chatgpt-instructions.md) for ChatGPT Projects
 
 MIT licensed. Fork it, adapt the skills, build on it.
 
