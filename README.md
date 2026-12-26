@@ -160,7 +160,8 @@ Under the hood: a remote MCP server (Streamable HTTP) with OAuth sign-in. Search
 ## Your data, your permissions
 
 - **Read** to search and view. **Write** to save ads and track rivals. **Spend** for anything that uses credits.
-- Making an ad or tracking a rival uses credits. Your AI shows the exact cost and asks first.
+- Paid plans include competitor tracking across your account. Growth covers up to 5 rivals, Scale 20 and Agency 40. Adding or renewing a rival within your account’s allowance uses zero credits. See [tracking limits](https://stealads.ai/docs/tracking-rivals).
+- Each finished image ad uses 10 credits. Your AI shows the cost and asks before spending credits. For scheduled Monday ads, you confirm the cost when you set them up. See [plans and credits](https://stealads.ai/pricing).
 - Revoke access in StealAds Settings.
 - [Privacy policy](https://stealads.ai/privacy) · [Terms](https://stealads.ai/terms)
 

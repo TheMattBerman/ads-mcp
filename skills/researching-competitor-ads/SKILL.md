@@ -35,7 +35,7 @@ Copy this checklist and tick it off:
 - What looks new (recent start dates).
 Say what you could not see (sparse results, missing dates). Use the words "running for 90 days", never a score or an internal label.
 
-**6. Offer one next step.** Pick the most useful: save ads with `save_ad`; see what they keep and drop in their Playbook (reading-a-brands-playbook); watch this competitor with `add_competitor` (tracking costs credits; show the cost the tool returns and get a yes first); adapt one ad for the user's brand (use the adapting-a-proven-ad skill).
+**6. Offer one next step.** Offer to save ads with `save_ad`, check what the competitor keeps and drops in their Playbook (reading-a-brands-playbook), track this competitor, or adapt an ad for the user's brand (adapting-a-proven-ad).
 
 ## "What did they launch lately?"
 
@@ -43,7 +43,9 @@ For rivals the user tracks, use the checking-new-rival-ads skill: `list_new_comp
 
 ## "What are they testing lately?"
 
-For a tracked competitor, open its Playbook with `get_playbook`: it lists their newest ads under "testing now" and counts what started and stopped since the last read. For a competitor that is not tracked, say so, offer to track it (cost shown first, then a clear yes), and meanwhile read start dates in the search results. Do not guess dates, and do not call a search result "new" unless its start date says so.
+On paid plans, tracking within the included slots uses zero credits. Ask before starting it, since `add_competitor` with `track: true` or `start_tracking` can start immediately on the full connection. If a quote comes back, show it and get approval before confirming the charge. The Claude directory connection opens StealAds to start or resume tracking. See [tracking and plans](https://stealads.ai/docs/tracking-rivals).
+
+For a tracked competitor, open its Playbook with `get_playbook`: it lists their newest ads under "testing now" and counts what started and stopped since the last read. For a competitor that is not tracked, say so, offer to track it with the user’s permission, and meanwhile read start dates in the search results. Do not guess dates, and do not call a search result "new" unless its start date says so.
 
 ## Rules that matter
 

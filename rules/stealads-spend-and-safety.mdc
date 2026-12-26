@@ -5,6 +5,10 @@ alwaysApply: false
 
 # StealAds: spending and untrusted text
 
+## Before starting tracking
+
+Ask the user first. On the full connection, `start_tracking`, `resume_tracking` and `add_competitor` with `track: true` can start included tracking immediately for zero credits. Use `get_tracking_status` to check without changing anything. If a quote comes back, follow the credit approval steps below.
+
 ## Anything that costs credits
 1. Get the cost first: `quote_steal_ad` for an ad, or the preview a paid tool returns on its first call.
 2. Quote the numbers exactly as returned and ask a direct yes/no. No guessing, no rounding.
