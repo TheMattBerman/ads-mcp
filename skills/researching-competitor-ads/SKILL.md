@@ -7,6 +7,8 @@ description: Finds and analyzes the ads a competitor or brand is running on Meta
 
 Answers "what ads is X running, and what can I learn from them?" with StealAds (StealAds). Not for managing the user's own ad account or reading their ad performance; use their ad-account connector for that.
 
+For ad research in Claude, use the full custom connector at `https://mcp.stealads.ai/mcp`. If search tools are missing, explain how to connect and stop before searching.
+
 ## Workflow
 
 Copy this checklist and tick it off:
@@ -43,7 +45,7 @@ For rivals the user tracks, use the checking-new-rival-ads skill: `list_new_comp
 
 ## "What are they testing lately?"
 
-On paid plans, tracking within the included slots uses zero credits. Ask before starting it, since `add_competitor` with `track: true` or `start_tracking` can start immediately on the full connection. If a quote comes back, show it and get approval before confirming the charge. The Claude directory connection opens StealAds to start or resume tracking. See [tracking and plans](https://stealads.ai/docs/tracking-rivals).
+On paid plans, tracking within the included slots uses zero credits. Ask before starting it, since `add_competitor` with `track: true` or `start_tracking` can start immediately on the full connection. If a quote comes back, show it and get approval before confirming the charge. See [tracking and plans](https://stealads.ai/docs/tracking-rivals).
 
 For a tracked competitor, open its Playbook with `get_playbook`: it lists their newest ads under "testing now" and counts what started and stopped since the last read. For a competitor that is not tracked, say so, offer to track it with the user’s permission, and meanwhile read start dates in the search results. Do not guess dates, and do not call a search result "new" unless its start date says so.
 

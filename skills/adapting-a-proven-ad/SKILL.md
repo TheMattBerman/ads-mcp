@@ -1,6 +1,6 @@
 ---
 name: adapting-a-proven-ad
-description: Turns a long-running Meta ad found in StealAds into a new ad for the user's own brand by adapting its structure, hook and offer shape. Use when the user says make me an ad like this, adapt or remix this ad for my brand, turn this competitor ad into mine, create a version of this ad, or wants a new ad based on a long-running one. Previews the cost, asks approval and delivers the finished ad; on connections without image tools it gives the user a link to finish in the StealAds app.
+description: Turns a long-running Meta ad found in StealAds into a new ad for the user's own brand by adapting its structure, hook and offer shape. Use when the user says make me an ad like this, adapt or remix this ad for my brand, turn this competitor ad into mine, create a version of this ad, or wants a new ad based on a long-running one. On the full connection, previews the cost, asks for approval and delivers the finished ad.
 ---
 
 # Adapting a proven ad
@@ -9,9 +9,7 @@ Takes one ad the user likes and helps make a new ad for **their** brand from its
 
 ## Check what this connection can do
 
-- If `quote_steal_ad` and `steal_ad` are available, follow **Make it here**.
-- If only `make_ad_in_stealads` is available, follow **Hand off**.
-- If neither is available, say the connection cannot make ads and suggest opening the StealAds app. Do not invent a way to make the image.
+Use the full connection. Check for `quote_steal_ad` and `steal_ad` first. If either is missing, stop and explain how to open StealAds or connect. In Claude, add `https://mcp.stealads.ai/mcp` as a custom connector. Do not invent a link to a selected ad.
 
 ## Start with the source ad
 
@@ -35,11 +33,6 @@ Takes one ad the user likes and helps make a new ad for **their** brand from its
 7. Check `get_ad_status` until the image is ready (usually a few minutes), then show the image and offer its download. Do not tell the user to check back later. If it takes unusually long, say so and keep checking.
 
 If the quote shows not enough credits, say so plainly and point to the StealAds app to add credits. Do not retry.
-
-## Hand off
-
-3. Call `make_ad_in_stealads` with the ad id. It checks the user can use that ad and returns a link that opens the StealAds app with the ad already selected. The user picks their brand and sees the cost in the app; nothing is made or charged from here.
-4. Reply with the plan sentence and the link: "Open this to finish your version in StealAds. You'll choose your brand and see the cost before anything is made." Do not describe or promise the result image. Do not try other tools to produce an image.
 
 ## Rules that matter
 

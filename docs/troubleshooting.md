@@ -2,7 +2,9 @@
 
 **"Couldn't reach the server" or the connection fails.** Use the exact address `https://mcp.stealads.ai/mcp`, including `/mcp`.
 
-**The agent can search but cannot make an ad.** If you connected StealAds from Claude's Connectors directory, that is by design: it hands you a link to finish the ad in the StealAds app. To make ads in the chat, add `https://mcp.stealads.ai/mcp` as a custom connector instead. Otherwise your connection may not include the spend permission; reconnect and approve spending, or finish the ad in the app.
+**Claude can see my brands but cannot search ads.** The directory connection covers account, brand and campaign work, copy edits and support. For ad search, tracking, saved ads, Monday drops or making ads in chat, add `https://mcp.stealads.ai/mcp` as a custom connector.
+
+**The agent can search but cannot make an ad.** Check whether you approved spend permission on the full connection. Reconnect to choose permissions, or finish the ad in StealAds.
 
 **A table comes back as text, or is refused.** Only your tracked rivals' ads and the competitor analysis can be returned as a table, one page at a time. Library searches are text or JSON only.
 

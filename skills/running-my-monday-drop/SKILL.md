@@ -9,7 +9,7 @@ A drop is a small set of ad concepts StealAds builds each week for a brand: it l
 
 ## Check what this connection can do
 
-- Reading needs `get_automation_status` and `list_weekly_drops`. Both are read-only.
+- Reading a drop needs the full connection. If `get_automation_status` or `list_weekly_drops` is missing, stop. In Claude, ask the user to add `https://mcp.stealads.ai/mcp` as a custom connector.
 - Users can turn Monday drop on or off for each brand and choose Picks only or the number of finished ads in the app. Say so and give the app link if you have one. Do not claim you changed settings.
 
 ## Workflow
@@ -23,7 +23,7 @@ A drop is a small set of ad concepts StealAds builds each week for a brand: it l
 
 **1. Brand.** `list_brands`; one brand: use it and say which; several: ask.
 
-**2. Read.** `get_automation_status` for whether Autopilot is on, the drop day, and whether source material is ready. `list_weekly_drops` for recent drops with their status, how many concept cards each has, and how many finished ads are done. On the full connection, use `get_weekly_drop` with the brand and drop IDs to read the picks, reasons and links to finished ads. On the Claude directory connection, report only the status and counts.
+**2. Read.** Use `get_automation_status` for the brand’s Monday settings and source readiness. Use `list_weekly_drops` for recent drops, status and counts. Use `get_weekly_drop` with the brand and drop IDs to read the picks, reasons and links to finished ads.
 
 **3. Say what happened.** Plain words:
 - **Arrived:** "This week's drop landed Monday with N concept cards." If finished ads were made, say how many are ready.

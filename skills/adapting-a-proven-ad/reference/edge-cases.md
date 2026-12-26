@@ -12,7 +12,7 @@
 - The ad cannot be found or opened: ask for a link from the library; do not substitute a different ad silently.
 
 ## Brand problems
-- No brand saved: on a full connection, stop and point to the app. On a research-only connection the app handles brand setup. Do not guess a brand from the conversation.
+- If no brand is saved, ask the user to set up a brand in StealAds first. Do not guess a brand from the conversation.
 - The user wants a different product than the brand's default: mention it in the plan sentence; the tool takes optional notes.
 
 ## Cost and approval

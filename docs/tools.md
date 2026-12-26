@@ -1,6 +1,6 @@
 # What the tools do
 
-Your agent sees the exact tool names and descriptions when it connects. This page describes them by job so it stays accurate as names are refined.
+Your agent sees the exact tool names and descriptions when it connects. This table covers the full connection. See [which connection to use](#two-versions-of-the-connection) for Claude.
 
 | Job | What you get |
 | --- | --- |
@@ -19,7 +19,7 @@ Your agent sees the exact tool names and descriptions when it connects. This pag
 | Weekly drop | Check whether the Monday drop arrived. On the full connection, read the picks, reasons and links to finished ads for that brand |
 | Save | Save ads to a swipe file and organize them into collections |
 | Brands | See the brands in your account |
-| Make an ad | Check the cost and approve it before anything is made. On the Claude address (`https://mcp.stealads.ai/mcp/claude`) this step is a link that opens the ad in the StealAds app instead |
+| Make an ad | On the full connection, check the cost and approve it before making the ad |
 | Account | Check your credits and the connected account |
 | Help | Ask for help, report a problem or request a feature |
 
@@ -36,4 +36,4 @@ Paid plans include tracking up to the account limit. Adding or renewing an inclu
 ## Two versions of the connection
 
 - `https://mcp.stealads.ai/mcp` offers the full set of tools. Use it for custom connectors and coding agents.
-- The Claude directory connection (`https://mcp.stealads.ai/mcp/claude`) supports research, saved ads, copy, brand tools and support. You can check or pause tracking here. To start or resume tracking or make an ad, follow the link to StealAds.
+- The Claude directory connection (`https://mcp.stealads.ai/mcp/claude`) covers your account, brands and brand images, campaign briefs, campaign results, ad copy edits and support. For ad search, saved ads, competitor tracking and the weekly drop, add `https://mcp.stealads.ai/mcp` as a custom connector.
