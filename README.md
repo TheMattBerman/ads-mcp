@@ -38,7 +38,7 @@ You sign in with your StealAds account the first time. No keys to paste. You app
 | --- | --- |
 | **Claude Code** (server + skills) | `/plugin install stealads --marketplace TheMattBerman/ads-mcp` |
 | **Claude Code** (server only) | `claude mcp add --transport http stealads https://mcp.stealads.ai/mcp`, then `/mcp` to sign in |
-| **Claude** (claude.ai, Desktop) | Customize > Connectors > add custom connector > `https://mcp.stealads.ai/mcp`, then sign in to StealAds |
+| **Claude** (claude.ai, Desktop) for ad research and creation | Customize > Connectors > add custom connector > `https://mcp.stealads.ai/mcp`, then sign in to StealAds |
 | **ChatGPT** | [Add the StealAds plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af4d9f919e881919481e27ee24f1c9c), select Connect and sign in to StealAds |
 | **Cursor** | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=stealads&config=eyJ1cmwiOiJodHRwczovL21jcC5zdGVhbGFkcy5haS9tY3AifQ==), or add `{"mcpServers":{"stealads":{"url":"https://mcp.stealads.ai/mcp"}}}` to `.cursor/mcp.json` |
 | **Codex** | `codex mcp add stealads --url https://mcp.stealads.ai/mcp` then `codex mcp login stealads` |
@@ -107,7 +107,7 @@ The server gives your AI the tools. These skills teach it how a strategist uses 
 | [`finding-long-running-ads-in-a-category`](skills/finding-long-running-ads-in-a-category/SKILL.md) | "Which fitness studio ads have kept running?" | One category search, then three patterns and one idea for your brand |
 | [`reading-what-a-category-keeps-and-drops`](skills/reading-what-a-category-keeps-and-drops/SKILL.md) | "What do meal kit brands keep running, and what do they drop?" | Builds a category read from a sample of public ads: keepers, short-lived ads, crowded and open angles |
 | [`finding-longest-running-ads`](skills/finding-longest-running-ads/SKILL.md) | "Which meal kit ads have lasted?" | Searches with a run-time floor, checks which are still live, explains why they might have lasted |
-| [`adapting-a-proven-ad`](skills/adapting-a-proven-ad/SKILL.md) | "Make me an ad like this for my brand" | Adapts the structure and offer shape, shows the cost and asks before anything is made, or hands you a link to finish it in the app |
+| [`adapting-a-proven-ad`](skills/adapting-a-proven-ad/SKILL.md) | "Make me an ad like this for my brand" | On the full connection, adapts the structure and offer shape, shows the cost and asks before making the ad |
 | [`checking-new-rival-ads`](skills/checking-new-rival-ads/SKILL.md) | "What did my competitors launch this week?" | Reads the new ads your tracked rivals started running, and writes a short weekly report |
 | [`running-my-monday-drop`](skills/running-my-monday-drop/SKILL.md) | "Did my Monday drop arrive?" | Reads your weekly StealAds drop, explains a skipped week, and can run a weekly briefing routine |
 
@@ -121,7 +121,7 @@ Two short [Cursor rules](rules) keep the agent honest: it asks before anything c
 | --- | --- |
 | **It reads the ads, not just lists them** | Every ad comes with its hook (spoken and on-screen), format and how long it has run, so your AI can reason about why it lasted |
 | **Longevity is the signal** | An ad a rival keeps paying for is the clearest public sign it kept running. StealAds puts run time on every ad and tells you which ones are still live |
-| **From research to your own ad** | Find a long-running ad, then adapt it for your brand. Cost is shown and approval asked before anything is made. On the Claude address you get a link that opens the ad in StealAds with it already selected |
+| **From research to your own ad** | Use the full connection to find a long-running ad and adapt it for your brand. You see the cost and approve it before the ad is made |
 | **Honest about what it knows** | Results are a sample, labeled as one. Run time is a sign an ad lasted, not proof it sold. No made-up totals |
 | **Playbooks, not just a feed** | Open a rival's Playbook and see what they kept running, what they dropped inside a month, how long each format lasts, and what they are testing now |
 | **Safe by default** | Read, write and spend are separate permissions. Nothing costs credits without a clear yes. Revoke any time |
@@ -160,7 +160,8 @@ Under the hood: a remote MCP server (Streamable HTTP) with OAuth sign-in. Search
 ## Your data, your permissions
 
 - **Read** to search and view. **Write** to save ads and track rivals. **Spend** for anything that uses credits.
-- Making an ad or tracking a rival uses credits. Your AI shows the exact cost and asks first.
+- Paid plans include competitor tracking across your account. Growth covers up to 5 rivals, Scale 20 and Agency 40. Adding or renewing a rival within your account’s allowance uses zero credits. See [tracking limits](https://stealads.ai/docs/tracking-rivals).
+- Each finished image ad uses 10 credits. Your AI shows the cost and asks before spending credits. For scheduled Monday ads, you confirm the cost when you set them up. See [plans and credits](https://stealads.ai/pricing).
 - Revoke access in StealAds Settings.
 - [Privacy policy](https://stealads.ai/privacy) · [Terms](https://stealads.ai/terms)
 

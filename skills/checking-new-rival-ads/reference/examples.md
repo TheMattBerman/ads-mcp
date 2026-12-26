@@ -17,4 +17,4 @@
 3. Share the CSV rows in the reply. Say it covers one page, not every ad Rival Co has run. Offer the next page with `next_cursor`.
 
 ## Empty window
-`list_new_competitor_ads` returns no ads for the last seven days. Say: "I found no new ads from your tracked rivals in the last week. That can mean nothing new started, or that a scan has not run yet." Offer a 30-day window, or `scan_competitor` for a rival (tracking scans can use credits: show the cost and get a yes first).
+`list_new_competitor_ads` returns no ads for the last seven days. Say: "I found no new ads from your tracked rivals in the last week. That can mean nothing new started, or that a scan has not run yet." Offer a 30-day window, or a one-time check of an already tracked rival with `scan_competitor`. Show the preview and wait for approval. A scan adds no charge and cannot renew tracking. Confirm only with the returned key and `max_credits: 0`.

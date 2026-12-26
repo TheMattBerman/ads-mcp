@@ -14,4 +14,4 @@ Reply shape:
 Ask which competitor if unclear. Then `search_advertisers` -> `search_ads` with `min_run_days: 90`. If empty, retry once with 60 and say you lowered the bar.
 
 ## 3. "What is my competitor testing right now?"
-`list_brands` to find the brand, `list_competitors` to find the rival, `get_playbook` and read "testing now" and what started since the last read. If the rival is not tracked, say so and offer `add_competitor` with the cost shown first.
+`list_brands` to find the brand, `list_competitors` to find the rival, `get_playbook` and read "testing now" and what started since the last read. If the rival is not tracked, say so and ask before starting tracking. Included slots on paid plans use zero credits and can start immediately. If the tool quotes a charge, show it and wait for explicit approval.

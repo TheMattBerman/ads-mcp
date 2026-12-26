@@ -33,7 +33,9 @@ Also read how long each format lasts (the median run per format) and the rival's
 - **Testing now:** what is new and unproven.
 - **Your move:** one concrete thing to try, in one sentence.
 
-**5. Offer one next step.** Adapt their best kept ad (adapting-a-proven-ad), or track them so their Playbook stays current (`add_competitor`, cost shown first), or compare to the category (reading-what-a-category-keeps-and-drops).
+**5. Offer one next step.** Adapt their best kept ad (adapting-a-proven-ad), or offer to track them so their Playbook stays current, or compare to the category (reading-what-a-category-keeps-and-drops).
+
+Ask before starting tracking. On the full connection, tracking within a paid plan’s allowance can start on the first call for zero credits. If the tool quotes a charge, show it and wait for approval before confirming.
 
 ## Rules that matter
 
